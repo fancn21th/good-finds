@@ -4,12 +4,18 @@
 
 ## 书籍与文章
 
+- [Books: AI engineering](https://fanout.sh/ai-engineering/books) — Fanout 整理的 AI 工程书单。
 - [Artificial Intelligence: A Modern Approach](https://aima.cs.berkeley.edu/) — Stuart Russell 和 Peter Norvig 著的人工智能教材。
 - [How to Be Successful](https://blog.samaltman.com/how-to-be-successful) — Sam Altman 谈如何取得成功。
 
 ## 学术与研究
 
 - [MIT CSAIL Theory of Computation](https://toc.csail.mit.edu/) — MIT CSAIL 的计算理论研究组主页。可以按算法、复杂性理论、密码学等方向找到研究团队，也可以查看近期研讨会。
+
+## 优质信息源
+
+- [Who to follow: AI engineering](https://fanout.sh/ai-engineering/people) — Fanout 整理的 X 账号清单，涵盖 AI 研究者、开源开发者、GPU 工程师和论文推送账号。
+- [Big Think](https://bigthink.com/) — 通过专家访谈和文章探索哲学、科学与技术等领域。可以从“人有自由意志吗？”这样的问题入手，看看不同学科的研究者如何回答。
 
 ## 视频与频道
 
